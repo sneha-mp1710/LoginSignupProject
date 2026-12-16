@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+
+# Local environment files may contain credentials. Keep examples shareable.
+.env
+.env.*
+!**/.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
